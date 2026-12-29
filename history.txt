@@ -1,5 +1,9 @@
 HOMEWORK — HISTORY (completed work archive)
 ============================================
+PASS HW1115-A RUN 1 (2026-12-29, Opus 5.6). New musc1115/: hw01_triads (Chord Crush or 48-triad video), hw02_minor_scales_
+  arpeggios (Paste A video, Paste B draft for SF-MINOR), sprint00_pretest, sprint01, sprint_guide, roster. Sam's 12-29 sprint
+  rules stated in plain words. App names read from the live apps' code; the sprint pages of BWV Open Score and Orbit did not exist
+  yet. Nothing in Canvas. WHATS-NEW: none.
 PASS B3-TEXT (2026-11-03 PM, Sonnet 5.5, —OER docs/passes_2026-11-03_board3_followups.txt
   block E; gated on DC-SEVENTHS f26584c, CC-SAVE 8a097d7, KS-HUB 277e3a4).
   Read Da_Capo docs/board3_qa.txt and the final commits and FOR SAM blocks of

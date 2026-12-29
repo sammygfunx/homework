@@ -14,6 +14,9 @@ app at all" and one game — or two apps, or a paper option beside an app
 option — has no natural owner, and before 2026-09-15 would have been
 parked in whichever repo was nearest. This folder is where those live.
 
+MUSC 1115 (spring 2027) has its own subfolder, musc1115/, with its own
+roster.txt. Same file shape. Weekly sprints have no video way.
+
 It is text only: no Godot project, no build, no deploy. It holds
   hw<N>_<slug>.txt      one ready-to-paste assignment per file, in the
                         same five-section shape every canvas_assignment_

@@ -1,0 +1,87 @@
+===========================================================
+MUSC 1115 S27 -- SPRINT 1 -- CANVAS ASSIGNMENT
+Written 2026-12-29 (HW1115-A run 1).
+STATUS: DRAFT. Part 1 matches Sam's 12-29 rules (the app change is LSL-SPRINT-FIX). Part 2 waits on BWV-SPRINT: check its
+link, button names and rules before creating.
+Week 2. Opens Wed Jan 20, due Tue Jan 26, 2027, 11:59 PM Eastern. 20 points. This is the model for Sprints 2 to 11.
+===========================================================
+
+FACTS
+  PART 1   Lead Sheet Lab, ?sprint=1: benchmark 60 s + ladder 2 min at Level 1 (major + minor triads, all 12 roots). 10 points:
+           BOTH the benchmark and the ladder need at least 5 chords right on the first try; the ladder also needs 70%.
+  PART 2   BWV Open Score, form OS1: the soprano line of an unseen chorale, 3 minutes, 70% right on the first try. 10 points.
+  GRADE    the BEST run. The FIRST run is kept as the honest data point and is not graded. Unlimited retries. No video way.
+  CANVAS   Online: Text Entry ONLY. Two codes in one box. Homework group. Due 2027-01-26 23:59 = 2027-01-27T04:59:00Z.
+
+===========================================================
+1. THE CANVAS ASSIGNMENT
+===========================================================
+TITLE
+Sprint 1: Chord Symbols and a Chorale Soprano
+
+DESCRIPTION
+===HTML===
+<p><strong>Due Tuesday, January 26, 11:59 PM.</strong> 20 points, about 8 minutes. New to sprints? Read the Sprint Guide in the Week 1 module first.</p>
+<p>You need a MIDI keyboard connected to a computer or Chromebook, in Chrome, Edge or Firefox. Use the same computer and browser for all your runs, and type your name and Student ID the same way every time.</p>
+
+<h4>Part 1: Lead Sheet Lab (10 points)</h4>
+<ol>
+<li>Open <a href="https://lead-sheet-lab.netlify.app/?sprint=1">https://lead-sheet-lab.netlify.app/?sprint=1</a>.</li>
+<li><strong>Benchmark, 60 seconds.</strong> Play each chord you see, in any inversion. It mixes nine kinds of triads and seventh chords. Skip any you do not know. It is the same mix every week, so you can watch your number grow.</li>
+<li><strong>Ladder, 2 minutes, Level 1:</strong> major and minor triads on any root.</li>
+<li><strong>To earn the 10 points:</strong> get at least 5 chords right on the first try in the benchmark, and at least 5 in the ladder. In the ladder, at least 70% of your chords must also be right on the first try.</li>
+</ol>
+
+<h4>Part 2: BWV Open Score (10 points)</h4>
+<ol>
+<li>Open <a href="https://bwv-open-score.netlify.app">https://bwv-open-score.netlify.app</a> and choose Sprint 1.</li>
+<li><strong>Soprano line, 3 minutes.</strong> Play the soprano line of a chorale you have not seen, with your right hand. The music waits for you.</li>
+<li><strong>To earn the 10 points:</strong> play at least 70% of the notes right on the first try.</li>
+</ol>
+
+<h4>Your first run and your best run</h4>
+<ul>
+<li>Your first run counts from the first note you play. It is saved even if you stop early, and it shows where you were that week. It is not your grade.</li>
+<li>After that, run it again as many times as you like. <strong>Your best run is the one that is graded,</strong> so a rough first run cannot hurt you.</li>
+<li>Let the clock run out. Only a full run earns points.</li>
+<li>Speed is not graded. Slow and right beats fast and wrong.</li>
+</ul>
+
+<h4>To submit</h4>
+<p>Copy the code from each app. Paste both codes into one <strong>Text Entry</strong> box here, each on its own line. If you improve later, paste your new codes and submit again before the due date. The last one you submit is the one I grade, so include both codes every time.</p>
+<p>Tapping the screen or using computer keys is practice only. There is no video option for sprints. No MIDI keyboard at home? Use the piano lab during open hours or a keyboard in the music library. Late work loses 20% in the first 24 hours and 30% after that.</p>
+===HTML===
+
+===========================================================
+2. WHAT TO SAY IN CLASS
+===========================================================
+"Sprint 1 is due Tuesday night, about eight minutes, two apps. In Lead Sheet Lab, one minute of mixed chords and then two
+minutes of major and minor triads. You need at least five right in each, and 70% in the two-minute one. Then in BWV Open Score,
+play the soprano line of a chorale for three minutes. Your first run is saved the moment you play a note, but it isn't your
+grade. Run it as often as you like; your best one counts. Paste both codes in one box."
+
+===========================================================
+3. ANNOUNCEMENT
+===========================================================
+Subject: Sprint 1, due Tue 1/26 at 11:59 PM
+Sprint 1 is on Canvas: about 8 minutes, two apps, two codes in one text box. You need a MIDI keyboard and a computer or
+Chromebook. In Lead Sheet Lab, get at least 5 chords right in the benchmark and in the ladder, with 70% right in the ladder. In
+BWV Open Score, play a soprano line with 70% right. Run each as often as you like. Your best run is graded.
+
+===========================================================
+4. SAM'S CLICK-PATH
+===========================================================
+  [ ] BWV-SPRINT live? Fix Part 2's link, button name, and first-run and retry wording to match the app. NOT live by Jan 20:
+      delete Part 2, write "Part 1 ... (20 points)", "one code", about 4 minutes, and retitle it "Sprint 1: Chord Symbols".
+  [ ] Tab 5: this title, 20 points, text entry ONLY, Homework group, module Week 2, Available from 2027-01-20, due
+      2027-01-26 23:59, Publish unticked. Preview must show 2027-01-27T04:59:00Z.
+
+===========================================================
+5. NOTES (not for students)
+===========================================================
+  FOR GH-1115: Lead Sheet Lab 10 points, all or nothing: bm best (midi, full 60 s, 5+ right) AND core best (midi, full 120 s, level L1 or higher, 5+
+    right, 70% on the counts). BWV 10 points: OS1 best (midi, 70%).
+  FOR SAM: 5 right in the benchmark may be hard in Week 2 for a student who knows only major and minor triads. Those are 2 of
+    the 9 kinds, so about 1 chord in 4 or 5, and 5 of them takes about 22 chords shown, many skipped, in 60 seconds. Retries
+    are unlimited, but watch the pretest numbers on Jan 13. If many are under 5, consider starting the benchmark minimum later.
+  The 5-chord minimum is a Lead Sheet Lab rule. BWV has no such minimum in the design; Sam or BWV-SPRINT may add one.

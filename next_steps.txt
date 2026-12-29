@@ -45,6 +45,15 @@ Older Updated entries (HW-DEADLINES 2026-09-19, HW5-4 2026-09-18) and
 earlier housekeeping notes archived in history.txt 2026-09-23 (TIDY).
 Ranked high -> low.
 
+0-1115. MUSC 1115 SPRING 2027 (folder musc1115/, its own roster.txt). HW1115-A RUN 1 DONE 2026-12-29 (WHATS-NEW: none):
+   HW #1, HW #2, Sprint 0, Sprint 1, Sprint Guide. Nothing is in Canvas yet.
+   BEFORE CREATING (Fri Jan 8 to Sun Jan 10): replace the pretest and Sprint 1 button names for BWV Open Score and Orbit once
+     BWV-SPRINT and ORBIT-SPRINT are live; confirm Pit Pianist's ?sprint=0 (PP-1c); match the HW #2 chart name to LSL-1115-A.
+   WHEN SF-MINOR SHIPS (planned Jan 15): fill in hw02 Paste B's link and check its button names. Else HW #2 is video-only.
+   NEXT: HW1115-A run 2 = HW #3-#7 + Sprints 2-6 in the same shape, live by Wed Jan 20. Opus 5.6 medium | GATE: run 1 done |
+     TAG "HW1115-A:" | spec: —MUSC1115/planning/s27_skeleton.txt, s27_sprint_design.txt, F_m1115_master_plan.txt sec. 5.
+     sprint01.txt is the model for the weekly sprints.
+
 0B3V. B3-VIDEO-HW. DONE 2026-11-04 EVE (final commit "B3-VIDEO-HW:", WHATS-NEW: none). Block (from
    —OER/docs/passes_2026-11-04_b3video.txt item 1): rewrite Board 3 OPTION 5 as 60 chords (five qualities x twelve
    roots, up a half step from C, one hand, RH 1-2-3-5 / LH 5-3-2-1 no ring finger, quality said aloud, coursepack

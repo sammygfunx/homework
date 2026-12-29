@@ -1,0 +1,14 @@
+MUSC 1115 SPRING 2027 -- HOMEWORK + SPRINT ROSTER
+=================================================
+Created 2026-12-29 (HW1115-A run 1). One row per assignment. The 1105 roster stays in ../docs/roster.txt.
+Group: Homework, 25% of the course = 12 HW x 100 + 13 sprints x 20 = 1460 points. All due 11:59 PM Eastern.
+Every HW has an equally demanding video way. Sprints have none.
+
+ITEM        FILE                               OPENS       DUE         STATUS
+HW #1       hw01_triads.txt                    Mon Jan 11  Tue Jan 19  READY TO CREATE (rubric: GH-1115)
+Sprint 0    sprint00_pretest.txt               Wed Jan 13  Tue Jan 19  DRAFT: check PP-1c, BWV-SPRINT, ORBIT-SPRINT pages
+Guide       sprint_guide.txt (Canvas Page)     Mon Jan 11  --          READY once the unit apps match it
+HW #2       hw02_minor_scales_arpeggios.txt    Wed Jan 20  Tue Jan 26  Paste A (video) READY; Paste B waits on SF-MINOR
+Sprint 1    sprint01.txt                       Wed Jan 20  Tue Jan 26  DRAFT: check the BWV-SPRINT page
+HW #3-#7, Sprints 2-6                          run 2, live by Wed Jan 20
+HW #8-#12, Sprints 7-12                        HW1115-B, rolling from Mon Mar 1

@@ -1,0 +1,91 @@
+===========================================================
+MUSC 1115 S27 -- SPRINT 0: THE PRETEST -- CANVAS ASSIGNMENT
+Written 2026-12-29 (HW1115-A run 1).
+STATUS: DRAFT. Lead Sheet Lab's page is live. The other three sprint pages were not live when this was written (PP-1c,
+BWV-SPRINT, ORBIT-SPRINT, planned Fri Jan 8). CHECK THEIR LINKS AND NAMES before creating (section 4 A).
+In class Wed Jan 13, last 15 minutes. Anyone absent: due Tue Jan 19, 2027, 11:59 PM Eastern. 20 points.
+===========================================================
+
+FACTS
+  FORMS    60 seconds each, in this order: Lead Sheet Lab benchmark | Pit Pianist TI-PRE (B-flat clarinet) | BWV Open Score
+           OS-PRE (soprano + bass) | Orbit T-PRE. The order protects the first two if time runs out.
+  GRADE    5 points for one full 60-second run of each form, at any score. No minimum. No video way (Sam: sprints have none).
+  FIRST RUN  counts from the first note played, even if the student stops early.
+  CANVAS   Online: Text Entry ONLY. Four codes in one text box. Homework group. Due 2027-01-19 23:59 = 2027-01-20T04:59:00Z.
+
+===========================================================
+1. THE CANVAS ASSIGNMENT
+===========================================================
+TITLE
+Sprint 0: Pretest
+
+DESCRIPTION (each app is one numbered item, so a late app can be deleted cleanly)
+===HTML===
+<p><strong>We do this together in class on Wednesday, January 13.</strong> If you are absent, it is due Tuesday, January 19, 11:59 PM. 20 points.</p>
+<p>These are four short tests, 60 seconds each. They show where you are starting. You will play the same four in Week 14 to see how far you have come. Many of these skills will be new, so a low score is fine. <strong>Your score does not affect your grade: finishing each test earns 5 points.</strong></p>
+
+<h4>Before you start</h4>
+<ul>
+<li>You need a MIDI keyboard connected to a computer or Chromebook, in Chrome, Edge or Firefox. An iPad or iPhone will not work. Tapping the screen or using computer keys is practice only and earns no credit.</li>
+<li>Type your first name, last name and Student ID the same way in every app.</li>
+<li><strong>Your first run counts from the first note you play.</strong> It is saved even if you stop early, so begin only when you are ready. Let the clock run out: only a full run earns the points.</li>
+<li>You may run a test again as often as you like, but your first run stays on record as your starting point.</li>
+</ul>
+
+<h4>The four tests, in this order</h4>
+<ol>
+<li><strong>Lead Sheet Lab: chord symbols.</strong> Open <a href="https://lead-sheet-lab.netlify.app/?sprint=0">https://lead-sheet-lab.netlify.app/?sprint=0</a> and start the benchmark. Play each chord you see, in any inversion. Skip moves on.</li>
+<li><strong>Pit Pianist: B-flat clarinet.</strong> Open <a href="https://pit-pianist.netlify.app/?sprint=0">https://pit-pianist.netlify.app/?sprint=0</a>. Play the note the clarinet sounds, not the note you see. Any octave is fine.</li>
+<li><strong>BWV Open Score: two lines of a chorale.</strong> Open <a href="https://bwv-open-score.netlify.app">https://bwv-open-score.netlify.app</a> and choose the pretest. Play the bass with your left hand and the soprano with your right hand.</li>
+<li><strong>Orbit: transposing a tune.</strong> Open <a href="https://orbit-transpose.netlify.app">https://orbit-transpose.netlify.app</a> and choose the pretest. Play the tune in the new key it names.</li>
+</ol>
+
+<h4>To submit</h4>
+<p>After each test, copy the code from that app. Paste all four codes into one <strong>Text Entry</strong> box here, each on its own line. Each code starts with KTS1.</p>
+<p>There is no video option for sprints. If you do not have a MIDI keyboard at home, use a keyboard in the piano lab during open hours or one in the music library. If neither works for you, talk to me before the due date.</p>
+===HTML===
+
+===========================================================
+2. WHAT TO SAY IN CLASS
+===========================================================
+MONDAY JAN 11 (links only): "Bring your laptop or Chromebook Wednesday. Today just open the four links and check that the
+page finds your keyboard. DO NOT start a test. The first note you play starts your real first run."
+WEDNESDAY JAN 13: "Four tests, sixty seconds each. This is where you are starting, so a low score is fine, and it does not
+touch your grade. Finishing earns the points. Type your name and Student ID the same way each time. Once you play a note, that
+run is your first run, so get settled first, and keep going until the clock runs out. Copy the code after each one and paste all four into Canvas."
+
+===========================================================
+3. ANNOUNCEMENT (post Mon Jan 11)
+===========================================================
+Subject: Bring a laptop or Chromebook on Wednesday 1/13
+On Wednesday we play a four-minute pretest in class. Please bring a laptop or Chromebook with Chrome, Edge or Firefox, and a
+USB cable or adapter for the piano if you have one. An iPad or iPhone will not work for this. There is nothing to study. Please do
+not start the tests before class, because your first note counts as your first run.
+
+===========================================================
+4. SAM'S CLICK-PATH
+===========================================================
+  A. CHECK FIRST (by Sun Jan 10, the fix-or-fallback day)
+  [ ] The Pit Pianist link (?sprint=0) was read in PP-1c's unfinished code on 12-29. Confirm it opens the pretest.
+  [ ] Open all four links with a made-up name and ID. Change "choose the pretest" to the real button name, and use a direct
+      link where the app has one.
+  [ ] Any app not live: delete its numbered item, change "four" to "three" throughout, and use FALLBACKS below.
+  B. CREATE: tab 5, this title, 20 points, text entry ONLY, Homework group, module Week 1, Available from 2027-01-13,
+     due 2027-01-19 23:59, Publish unticked. Preview must show 2027-01-20T04:59:00Z.
+
+  FALLBACKS (s27_sprint_design.txt sec. 6)
+    Lead Sheet Lab not ready -> Sprint 0 moves to class Wed Jan 20, and Sprint 1 is the BWV part alone, for all 20 points.
+    BWV or Orbit not ready   -> run that test in class Wed Jan 20.
+    Pit Pianist not ready    -> replace item 2 with this one, and repeat it the same way in Week 14:
+===HTML===
+<li><strong>Pit Pianist: B-flat clarinet.</strong> Open <a href="https://pit-pianist.netlify.app">https://pit-pianist.netlify.app</a>, choose the B-flat clarinet, then <strong>Notes</strong>. Play it through once, including the sprint at the end. This one gives no code. Type two numbers from the results screen here instead: the percent after "Right on the first try" and the number after "Sprint".</li>
+===HTML===
+    With that item, "To submit" reads: "Paste your three codes and your two Pit Pianist numbers into one Text Entry box."
+
+===========================================================
+5. NOTES (not for students)
+===========================================================
+  USE: teaching only. Sam is not contacting UMCIRB, so there is no research use. The student text makes no research claim.
+  5 points a form is this file's reading of "20 for finishing every form"; it lets a student who loses one app keep 15.
+  FOR GH-1115: 5 points per app whose code has a sprint 0 "best" row by MIDI, 60 seconds long. Growth line = the FIRST row.
+  RISK: a student who tries a link before Wednesday uses up the honest first run. Sections 2 and 3 both warn about it.

@@ -1,0 +1,57 @@
+===========================================================
+MUSC 1115 S27 -- SPRINT GUIDE (ONE PAGE) -- CANVAS PAGE, WEEK 1 MODULE
+Written 2026-12-29 (HW1115-A run 1). STATUS: READY, once the unit apps' pages are live and match it.
+HOW TO POST: Canvas > Pages > + Page, title below, HTML editor, paste, Save & Publish, add to the Week 1 module.
+Source: —MUSC1115/planning/s27_sprint_design.txt secs. 3-6 + Sam's 12-29 rulings.
+===========================================================
+TITLE
+Sprint Guide
+
+===HTML===
+<p>A sprint is a short weekly reading workout at the keyboard: about 8 minutes, 20 points, due Tuesday at 11:59 PM. There are 13, one in every week from Week 1 to Week 14 except midterm week.</p>
+
+<h4>What you need</h4>
+<ul>
+<li>A MIDI keyboard connected to a computer or Chromebook, in Chrome, Edge or Firefox. An iPad or iPhone will not work.</li>
+<li>No keyboard at home? Use the piano lab during open hours or a keyboard in the music library.</li>
+<li>The same computer and browser for all your runs that week, and the same name and Student ID every time.</li>
+</ul>
+
+<h4>What you do</h4>
+<ol>
+<li><strong>Lead Sheet Lab (10 points).</strong> A 60-second benchmark with the same mix of chords every week, then a 2-minute ladder at that week's level.</li>
+<li><strong>A second app (10 points),</strong> about 3 minutes. The app changes during the semester.</li>
+<li>Copy the code from each app and paste both into one Text Entry box in Canvas.</li>
+</ol>
+
+<h4>The rules</h4>
+<ul>
+<li><strong>Five-chord minimum.</strong> In Lead Sheet Lab, get at least 5 chords right on the first try in the benchmark and at least 5 in the ladder. With fewer than 5 there is no credit yet, so run it again.</li>
+<li><strong>70% in the ladder and in the second app.</strong> At least 70% must be right on the first try. The benchmark has no percent to reach.</li>
+<li><strong>Your first run is saved from the first note you play,</strong> even if you stop early. It shows your progress over the semester. It is not your grade.</li>
+<li><strong>Only a full run earns points.</strong> Let the clock run out.</li>
+<li><strong>Unlimited retries.</strong> Run it as many times as you like. Your best run is graded.</li>
+<li><strong>Speed is not graded.</strong> Read carefully, and speed will come.</li>
+<li>Tapping the screen or using computer keys is practice only. Sprints have no video option.</li>
+<li>Sprint 0 (pretest) and Sprint 12 (posttest) are different: four 60-second tests, no minimum, and full credit for finishing.</li>
+</ul>
+
+<h4>The semester</h4>
+<table>
+<thead><tr><th scope="col">Sprint</th><th scope="col">Week</th><th scope="col">Due</th><th scope="col">Lead Sheet Lab ladder</th><th scope="col">Second app</th></tr></thead>
+<tbody>
+<tr><th scope="row">0</th><td>1</td><td>In class Jan 13</td><td>Pretest</td><td>Pretest: Pit Pianist, BWV Open Score, Orbit</td></tr>
+<tr><th scope="row">1 to 3</th><td>2 to 4</td><td>Jan 26, Feb 2, Feb 9</td><td>Triads, then slash chords</td><td>BWV Open Score: soprano, bass, then both</td></tr>
+<tr><th scope="row">4 to 6</th><td>5 to 7</td><td>Feb 16, Feb 23, Mar 2</td><td>Seventh chords</td><td>Orbit: transposing tunes</td></tr>
+<tr><th scope="row">7 to 9</th><td>9 to 11</td><td>Mar 23, Mar 30, Apr 6</td><td>Diminished 7ths, then four-bar lines</td><td>Pit Pianist: transposing instruments and alto clef</td></tr>
+<tr><th scope="row">10 and 11</th><td>12 and 13</td><td>Apr 13, Apr 20</td><td>Lines with secondary dominants</td><td>BWV Open Score: soprano, alto and bass</td></tr>
+<tr><th scope="row">12</th><td>14</td><td>Apr 27</td><td>Posttest</td><td>Posttest: the same three apps</td></tr>
+</tbody>
+</table>
+<p>Each sprint's Canvas assignment has its links and level. If it differs from this table, follow the assignment.</p>
+===HTML===
+
+NOTES (not for students)
+  The first-run and retry rules are Sam's 12-29 rulings for Lead Sheet Lab. The guide states them for every app, so
+  BWV-SPRINT, ORBIT-SPRINT and PP-1c / PP-SPRINT must follow them, or this page changes.
+  The 3-minute how-to video is optional and was not made.

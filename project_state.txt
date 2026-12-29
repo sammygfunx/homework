@@ -1,6 +1,7 @@
 HOMEWORK — PROJECT STATE
 =========================
 Created: 2026-09-15 (Pass 24, Opus 5, launched from —OER).
+2026-12-29 (HW1115-A run 1): NEW FOLDER musc1115/ for MUSC 1115 spring 2027 (HW, sprints, Sprint Guide, its own roster).
 Last updated: 2026-11-04 (CLS-HW: every app HW file uses Get Code / Copy Code / Student ID, section 1 trimmed; re-paste list in next_steps 0CLS). Before that: 2026-11-02 (W13-HW, Opus 5.5, —OER docs/passes_2026-11-02_
 ks_w13.txt section 4, gated on W13-SHEETS 83e8579, Sam away): Week 13.
 NEW hw12_pop_tune.txt (HW #12 — Pop Tune Composition, proposed title;

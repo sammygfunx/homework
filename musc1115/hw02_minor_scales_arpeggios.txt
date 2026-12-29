@@ -1,0 +1,96 @@
+===========================================================
+MUSC 1115 S27 -- HW #2: HARMONIC MINOR SCALES AND ARPEGGIOS -- CANVAS ASSIGNMENT
+Written 2026-12-29 (HW1115-A run 1).
+STATUS: PASTE A (video only) IS READY TO CREATE. PASTE B (app + video) IS A DRAFT until SF-MINOR ships the Scale
+Fingerprint minor level (planned Fri Jan 15). If it is not live by Wed Jan 20, HW #2 stays on Paste A.
+Week 2. Opens Wed Jan 20, due Tue Jan 26, 2027, 11:59 PM Eastern. 100 points.
+===========================================================
+
+FACTS
+  CONTENT  A, E and D minor: harmonic minor scale + tonic arpeggio, each hand alone, two octaves up and down = 12 parts.
+  GRADE    each of the 12 parts is 1/12 of the grade, in the video and (requested of SF-MINOR) in the app.
+  CANVAS   Paste A: File Upload + Text Entry (for a YouTube link). Paste B: the same two. Attempts unlimited, last one graded.
+           Homework group. Due 2027-01-26 23:59 = 2027-01-27T04:59:00Z.
+
+===========================================================
+1. THE CANVAS ASSIGNMENT
+===========================================================
+TITLE (both pastes)
+HW #2: A, E and D Harmonic Minor Scales and Arpeggios
+
+------------------------- PASTE A: VIDEO ONLY -------------------------
+===HTML===
+<p><strong>Due Tuesday, January 26, 11:59 PM.</strong> 100 points. Make a video of the A, E and D harmonic minor scales and minor arpeggios. Plan on about 30 minutes with practice.</p>
+<ul>
+<li>Play the keys in this order: A minor, E minor, D minor. In each key play four parts: scale with the left hand, scale with the right hand, arpeggio with the left hand, arpeggio with the right hand.</li>
+<li>Every part goes two octaves up and two octaves down, hands separately. Raise scale degree 7 in the scales, going up and coming down.</li>
+<li>Set a metronome to 60, loud enough for the video to pick up. Play eighth notes: two notes on each click.</li>
+<li>Before each part, say where the hand crosses on the way up. For example, for a C major scale: "Left hand: 3 crosses over, then 4" and "Right hand: thumb goes under after 3, then after 4."</li>
+<li>Use the fingering in the Harmonic Minor and Arpeggio Chart in the Week 1 module. You may keep the chart in front of you.</li>
+<li>Record one continuous take with no edits. Keep your hands and the keys in the frame. You may pause between parts.</li>
+</ul>
+<p><strong>Grade:</strong> 12 parts, each worth the same. A part earns full credit when the notes, the fingering, the spoken crossing and the steady beat are all right, and part of the credit when some of them are. Record as many takes as you like and send your best one.</p>
+<p><strong>To submit:</strong> upload the video under <strong>File Upload</strong>, or paste a link to an unlisted YouTube video under <strong>Text Entry</strong>. Please do not send cloud drive links.</p>
+<p>The last one you submit is the one I grade. Late work loses 20% in the first 24 hours and 30% after that.</p>
+===HTML===
+
+------------------ PASTE B: APP OR VIDEO (DRAFT, SF-MINOR) ------------------
+Change Paste A in three places. Do not use this until SF-MINOR is live and its button names are checked.
+ 1. Replace the first paragraph with:
+===HTML===
+<p><strong>Due Tuesday, January 26, 11:59 PM.</strong> 100 points. The A, E and D harmonic minor scales and minor arpeggios. Pick ONE option. Both earn the same grade, and each takes about 30 minutes with practice.</p>
+
+<h4>OPTION 1: Scale Fingerprint</h4>
+<ul>
+<li>Open [LINK FROM SF-MINOR]. It works on a phone, a tablet or a computer, and you do not need a MIDI keyboard.</li>
+<li>For A, E and D minor, show the harmonic minor scale and the arpeggio, left hand and then right hand: tap the keys, then fill in the finger for each note.</li>
+<li><strong>Grade:</strong> 12 parts, each worth the same. You can do it as many times as you like; paste your best code.</li>
+<li><strong>To submit:</strong> press <strong>Finish and Get Code</strong>, then <strong>Copy Code</strong>, and paste the whole code here under <strong>Text Entry</strong>.</li>
+</ul>
+
+<h4>OPTION 2: Video</h4>
+===HTML===
+ 2. Keep the rest of Paste A as it is.
+ 3. Create with the SAME title: tab 5 then updates the assignment in place.
+
+===========================================================
+2. WHAT TO SAY IN CLASS
+===========================================================
+"Homework 2 is A, E and D harmonic minor, scale and arpeggio, left hand and then right hand, two octaves, metronome at 60 with
+two notes on a click. Before each one, tell me where the hand crosses. The chart is in the Week 1 module, and you can look at
+it. One take, due Tuesday night. The A minor scale and arpeggio are on Friday's quiz, hands separately, so do A minor first."
+(If Paste B is up, add: "Or do the same scales in Scale Fingerprint and paste the code. Same grade.")
+
+===========================================================
+3. ANNOUNCEMENT
+===========================================================
+Subject: HW #2: A, E and D Harmonic Minor Scales and Arpeggios, due Tue 1/26 at 11:59 PM
+HW #2 is on Canvas. Record the harmonic minor scale and the arpeggio in A, E and D minor: left hand, then right hand, two
+octaves up and down, metronome at 60, two notes on each click. Say where the hand crosses before each one. Use the fingering
+chart in the Week 1 module. Start with A minor, because it is on Quiz 1 this Friday.
+
+===========================================================
+4. SAM'S CLICK-PATH
+===========================================================
+  [ ] Tab 5 as for HW #1, with this title, module Week 2, Available from 2027-01-20, due 2027-01-26 23:59, Paste A.
+      Preview must show 2027-01-27T04:59:00Z.
+  [ ] The chart named in the text comes from LSL-1115-A run 1. If its title differs, fix the name in the paste.
+  [ ] If SF-MINOR is live by Jan 20: use Paste B. After Jan 20, add it only as an extra option and announce it.
+  [ ] Videos: SpeedGrader. Suggested: 100 x (sum of 12 parts) / 12; in each part, notes 40%, fingering 30%, crossing 15%,
+      beat 15%.
+
+===========================================================
+5. NOTES (not for students)
+===========================================================
+  ANSWER KEY, the same in all three keys (from the PROF-1115 packet; the arpeggio digits still wait on Sam's 0-ARP sign-off)
+    Raised 7th: A minor G-sharp, E minor D-sharp, D minor C-sharp.
+    Scale, up      LH 5 4 3 2 1 3 2 1 4 3 2 1 3 2 1    3 crosses over, then 4, then 3
+                   RH 1 2 3 1 2 3 4 1 2 3 1 2 3 4 5    thumb under after 3, then 4, then 3
+    Arpeggio, up   LH 5 4 2 1 4 2 1                    4 crosses over
+                   RH 1 2 3 1 2 3 5                    thumb under after 3
+    Coming down, the same fingers in reverse.
+  FOR SF-MINOR: Paste B needs a direct link, keys A E D, scale + arpeggio, both hands, 12 equal parts, one code. If the app
+    keeps "Finish and Get Code" and "Copy Code", the draft needs only the link. The video plays up AND down; if the app shows
+    only the way up, as the major level does, compare the two workloads before calling them equal.
+  FOR GH-1115: one percent column over the app's total, 100 points, "assignment" = the title above.
+  CHOICES MADE HERE: the chart may be open (the major-scale HW was open book too); the grading split in section 4.

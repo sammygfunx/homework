@@ -1,0 +1,92 @@
+===========================================================
+MUSC 1115 S27 -- HW #1: MAJOR AND MINOR TRIADS -- CANVAS ASSIGNMENT
+Written 2026-12-29 (HW1115-A run 1). STATUS: READY TO CREATE (the hub rubric waits on GH-1115; codes can wait in Canvas).
+Week 1. Opens Mon Jan 11, due Tue Jan 19, 2027, 11:59 PM Eastern. 100 points. App code OR video, same grade.
+===========================================================
+
+FACTS
+  APP      Chord Crush v51.9.4, https://chord-crush-mobile.netlify.app. Chord Stages, Position Root, Major Triads and Minor
+           Triads, all 12 levels of each. Level N has N chords, so a stage is 78 chords and both are 156.
+  CODE     app id chordcrush, mode session_report, rows maj_levels and min_levels (attempted 12, correct = levels cleared).
+  GRADE    each of the 24 levels is 1/24 of the grade. Video: each of the 48 triads is 1/48 of the grade.
+  CANVAS   Online: Text Entry + File Upload. Attempts unlimited, the last submission is graded. Homework group.
+           Due 2027-01-19 23:59 = 2027-01-20T04:59:00Z.
+
+===========================================================
+1. THE CANVAS ASSIGNMENT
+===========================================================
+TITLE
+HW #1: Major and Minor Triads
+
+DESCRIPTION (paste everything between the two ===HTML=== lines)
+===HTML===
+<p><strong>Due Tuesday, January 19, 11:59 PM.</strong> 100 points. Play major and minor triads on all twelve roots. Pick ONE option. Both earn the same grade, and each takes about 30 minutes with practice.</p>
+
+<h4>OPTION 1: Chord Crush</h4>
+<ul>
+<li>Open <a href="https://chord-crush-mobile.netlify.app">https://chord-crush-mobile.netlify.app</a>. Press <strong>+ NEW PROFILE</strong> and make a new player for this class, even if you played last semester. Use a MIDI keyboard or a touch screen; a mouse cannot play a whole chord at once.</li>
+<li>Choose <strong>Chord Stages</strong>. Set <strong>Position</strong> to <strong>Root</strong> and <strong>Play as</strong> to <strong>Blocked</strong>.</li>
+<li>Clear all 12 levels of <strong>Major Triads</strong> and all 12 levels of <strong>Minor Triads</strong>. A finished stage says <strong>MASTERED</strong>. You can stop and come back on the same device and browser.</li>
+<li><strong>Grade:</strong> 24 levels, each worth the same. You can replay a level as often as you like.</li>
+<li><strong>To submit:</strong> on the title screen choose <strong>Statistics</strong>, then <strong>Get Code</strong>. Enter your first name, last name and Student ID, press <strong>Get Code</strong>, then <strong>Copy Code</strong>. Paste the whole code here under <strong>Text Entry</strong>.</li>
+</ul>
+
+<h4>OPTION 2: Video</h4>
+<ul>
+<li>Play 48 triads, hands together, one octave apart, in root position, with all three notes of each hand sounding at once. Left hand 5-3-1 (pinky, middle, thumb), right hand 1-3-5 (thumb, middle, pinky).</li>
+<li>Set a metronome to 60, loud enough for the video to pick up. Play a new chord every 2 beats.</li>
+<li>Play them in this order without stopping:
+<ol>
+<li>Major triads, up by half steps from C to B (12 chords).</li>
+<li>Minor triads, up by half steps from C to B (12 chords).</li>
+<li>Major triads around the cycle of 4ths: C, F, B-flat, E-flat, A-flat, D-flat, G-flat, B, E, A, D, G (12 chords).</li>
+<li>Minor triads around the same cycle (12 chords).</li>
+</ol></li>
+<li>Record one continuous take with no edits. Keep both hands and the keys in the frame. The whole video is under 2 minutes. If you miss a chord, keep going.</li>
+<li><strong>Grade:</strong> 48 chords, each worth the same. A chord counts when both hands play the right notes in time. Record as many takes as you like and send your best one.</li>
+<li><strong>To submit:</strong> upload the video under <strong>File Upload</strong>, or paste a link to an unlisted YouTube video under <strong>Text Entry</strong>. Please do not send cloud drive links.</li>
+</ul>
+
+<p>You may submit more than once. The last one you submit is the one I grade. Late work loses 20% in the first 24 hours and 30% after that.</p>
+===HTML===
+
+===========================================================
+2. WHAT TO SAY IN CLASS
+===========================================================
+"Homework 1 is major and minor triads on all twelve roots, due next Tuesday night. Pick one way. In Chord Crush, make a new
+player for this class, choose Chord Stages, Root, Blocked, and clear all twelve levels of Major and all twelve of Minor. Then
+Statistics, Get Code, and paste the code in Canvas. Or make a video: 48 triads, hands together, metronome at 60, a new chord
+every two beats, chromatic first and then the cycle of 4ths. Both earn the same grade. These are the triads on Quiz 1."
+
+===========================================================
+3. ANNOUNCEMENT
+===========================================================
+Subject: HW #1: Major and Minor Triads, due Tue 1/19 at 11:59 PM
+HW #1 is on Canvas. Pick ONE way, same grade:
+  CHORD CRUSH  https://chord-crush-mobile.netlify.app (MIDI keyboard or touch screen). Make a new profile. Chord Stages, Root,
+               Blocked: all 12 levels of Major Triads and all 12 of Minor Triads. Statistics, Get Code, Copy Code, paste it.
+  VIDEO        48 triads, hands together, metronome at 60, a new chord every 2 beats. The order is in the assignment.
+Monday, January 18 is a holiday, so start this week.
+
+===========================================================
+4. SAM'S CLICK-PATH
+===========================================================
+  [ ] Grading Hub tab 5: the three S27 1115 sections (course ids pending), title exactly as above, 100 points, "Online: text
+      entry" + tick "Also accept: file upload", Homework group, module Week 1, Available from 2027-01-11, due
+      2027-01-19 23:59, section 1's HTML in one paste, Publish unticked. Preview must show 2027-01-20T04:59:00Z.
+  [ ] Student View: a Text Entry tab and a File Upload tab. Publish.
+  [ ] Grade codes with GH-1115's HW #1 rubric ALONE: every Chord Crush code has the same mode, so a second Chord Crush
+      rubric loaded beside it would add into the same grade.
+  [ ] Videos: SpeedGrader. Score = 100 x (right chords) / 48, rounded.
+
+===========================================================
+5. NOTES (not for students)
+===========================================================
+  FOR GH-1115: rubric points 100; columns maj_levels percent 50 + min_levels percent 50; "assignment" = the title above.
+  CHOICES MADE HERE (say so if you disagree)
+    1. All 12 levels of each stage (HW #11 last fall asked for 6). Credit is per level, so 20 of 24 is 83.
+    2. A new profile is REQUESTED, not checked. The code carries no dates, so a student who reuses last fall's player could
+       submit old levels. The code cannot show it.
+    3. "Play as Blocked" is also requested, not checked: the code does not say which setting was used.
+    4. The video does not ask for spoken names; every 2 beats is quick. HW #7 will ask for names.
+  NOT VERIFIED: nobody timed the app way. 156 chords in about 30 minutes is an estimate.
